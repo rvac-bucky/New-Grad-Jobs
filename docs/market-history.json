@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-04T08:22:08.869013+00:00",
+    "last_updated": "2026-12-04T17:13:22.733917+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-05",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-04",
-      "total_jobs": 1462,
+      "total_jobs": 1449,
       "categories": {
-        "software_engineering": 944,
-        "infrastructure_sre": 222,
-        "data_engineering": 39,
-        "other": 96,
+        "software_engineering": 938,
         "data_ml": 143,
+        "infrastructure_sre": 228,
+        "data_engineering": 40,
+        "other": 82,
         "hardware": 13,
         "product_management": 3,
         "quant_finance": 2
       },
       "tiers": {
-        "unicorn": 841,
-        "other": 533,
-        "faang_plus": 88
+        "unicorn": 844,
+        "other": 543,
+        "faang_plus": 62
       },
       "top_companies": [
         {
@@ -5786,7 +5786,7 @@
         },
         {
           "company": "Anduril Industries",
-          "jobs": 212
+          "jobs": 215
         },
         {
           "company": "OpenAI",
@@ -5797,12 +5797,16 @@
           "jobs": 37
         },
         {
-          "company": "Stripe",
-          "jobs": 29
-        },
-        {
           "company": "Anthropic",
           "jobs": 27
+        },
+        {
+          "company": "Leidos",
+          "jobs": 24
+        },
+        {
+          "company": "Stripe",
+          "jobs": 24
         },
         {
           "company": "Glean",
@@ -5813,17 +5817,13 @@
           "jobs": 20
         },
         {
-          "company": "Boeing",
-          "jobs": 17
-        },
-        {
           "company": "Roblox",
           "jobs": 16
         }
       ],
       "unique_companies": 276,
-      "avg_jobs_per_company": 5.3,
-      "timestamp": "2026-12-04T08:22:08.868139+00:00"
+      "avg_jobs_per_company": 5.25,
+      "timestamp": "2026-12-04T17:13:22.731870+00:00"
     }
   ]
 }
