@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-05T15:02:13.565945+00:00",
+    "last_updated": "2026-12-05T22:18:48.817798+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-06",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-05",
-      "total_jobs": 1483,
+      "total_jobs": 1478,
       "categories": {
-        "data_ml": 155,
-        "software_engineering": 944,
-        "infrastructure_sre": 232,
-        "other": 93,
-        "hardware": 13,
+        "data_ml": 156,
+        "software_engineering": 941,
+        "infrastructure_sre": 231,
+        "other": 87,
+        "hardware": 18,
         "product_management": 3,
         "data_engineering": 40,
-        "quant_finance": 3
+        "quant_finance": 2
       },
       "tiers": {
-        "other": 559,
-        "unicorn": 843,
-        "faang_plus": 81
+        "faang_plus": 98,
+        "other": 540,
+        "unicorn": 840
       },
       "top_companies": [
         {
@@ -5790,11 +5790,11 @@
         },
         {
           "company": "OpenAI",
-          "jobs": 55
+          "jobs": 53
         },
         {
           "company": "Affirm",
-          "jobs": 40
+          "jobs": 39
         },
         {
           "company": "Anthropic",
@@ -5803,6 +5803,10 @@
         {
           "company": "Stripe",
           "jobs": 27
+        },
+        {
+          "company": "Northrop Grumman",
+          "jobs": 25
         },
         {
           "company": "Glean",
@@ -5815,15 +5819,11 @@
         {
           "company": "Roblox",
           "jobs": 16
-        },
-        {
-          "company": "Nuro",
-          "jobs": 15
         }
       ],
-      "unique_companies": 290,
-      "avg_jobs_per_company": 5.11,
-      "timestamp": "2026-12-05T15:02:13.563853+00:00"
+      "unique_companies": 288,
+      "avg_jobs_per_company": 5.13,
+      "timestamp": "2026-12-05T22:18:48.816812+00:00"
     }
   ]
 }
