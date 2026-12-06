@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-06T12:19:59.273953+00:00",
+    "last_updated": "2026-12-06T20:49:21.770013+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-07",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-06",
-      "total_jobs": 1454,
+      "total_jobs": 1535,
       "categories": {
-        "data_ml": 151,
-        "software_engineering": 932,
-        "infrastructure_sre": 231,
-        "other": 79,
-        "hardware": 14,
+        "software_engineering": 965,
+        "data_ml": 161,
+        "infrastructure_sre": 234,
+        "other": 109,
+        "hardware": 18,
         "product_management": 3,
         "data_engineering": 41,
-        "quant_finance": 3
+        "quant_finance": 4
       },
       "tiers": {
-        "faang_plus": 72,
-        "unicorn": 838,
-        "other": 544
+        "faang_plus": 118,
+        "unicorn": 840,
+        "other": 577
       },
       "top_companies": [
         {
@@ -5790,19 +5790,27 @@
         },
         {
           "company": "OpenAI",
-          "jobs": 51
+          "jobs": 52
         },
         {
           "company": "Affirm",
-          "jobs": 39
+          "jobs": 40
+        },
+        {
+          "company": "Stripe",
+          "jobs": 28
         },
         {
           "company": "Anthropic",
           "jobs": 28
         },
         {
-          "company": "Stripe",
-          "jobs": 27
+          "company": "Northrop Grumman",
+          "jobs": 25
+        },
+        {
+          "company": "Leidos",
+          "jobs": 24
         },
         {
           "company": "Glean",
@@ -5811,19 +5819,11 @@
         {
           "company": "Vercel",
           "jobs": 20
-        },
-        {
-          "company": "Roblox",
-          "jobs": 16
-        },
-        {
-          "company": "Nuro",
-          "jobs": 15
         }
       ],
-      "unique_companies": 290,
-      "avg_jobs_per_company": 5.01,
-      "timestamp": "2026-12-06T12:19:59.273204+00:00"
+      "unique_companies": 296,
+      "avg_jobs_per_company": 5.19,
+      "timestamp": "2026-12-06T20:49:21.768717+00:00"
     }
   ]
 }
