@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-07T02:12:43.876822+00:00",
+    "last_updated": "2026-12-07T11:35:26.418671+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-08",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-07",
-      "total_jobs": 1447,
+      "total_jobs": 1440,
       "categories": {
-        "software_engineering": 931,
-        "data_ml": 151,
-        "infrastructure_sre": 222,
-        "other": 86,
-        "hardware": 13,
+        "infrastructure_sre": 223,
+        "data_ml": 149,
+        "software_engineering": 928,
+        "other": 83,
+        "data_engineering": 38,
+        "hardware": 14,
         "product_management": 3,
-        "data_engineering": 39,
         "quant_finance": 2
       },
       "tiers": {
-        "other": 530,
-        "faang_plus": 78,
-        "unicorn": 839
+        "faang_plus": 67,
+        "other": 535,
+        "unicorn": 838
       },
       "top_companies": [
         {
@@ -5798,7 +5798,7 @@
         },
         {
           "company": "Stripe",
-          "jobs": 28
+          "jobs": 29
         },
         {
           "company": "Anthropic",
@@ -5821,9 +5821,9 @@
           "jobs": 15
         }
       ],
-      "unique_companies": 288,
-      "avg_jobs_per_company": 5.02,
-      "timestamp": "2026-12-07T02:12:43.875758+00:00"
+      "unique_companies": 291,
+      "avg_jobs_per_company": 4.95,
+      "timestamp": "2026-12-07T11:35:26.417623+00:00"
     }
   ]
 }
