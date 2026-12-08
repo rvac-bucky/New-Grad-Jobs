@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-08T00:51:50.875021+00:00",
+    "last_updated": "2026-12-08T11:27:41.203191+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-09",
@@ -5763,26 +5763,26 @@
     },
     {
       "date": "2026-12-08",
-      "total_jobs": 1491,
+      "total_jobs": 1433,
       "categories": {
-        "infrastructure_sre": 228,
-        "software_engineering": 945,
-        "data_engineering": 43,
+        "software_engineering": 924,
+        "infrastructure_sre": 226,
         "data_ml": 148,
-        "other": 107,
-        "hardware": 15,
+        "data_engineering": 41,
+        "other": 78,
+        "hardware": 11,
         "product_management": 3,
         "quant_finance": 2
       },
       "tiers": {
-        "unicorn": 835,
-        "other": 545,
-        "faang_plus": 111
+        "unicorn": 829,
+        "other": 536,
+        "faang_plus": 68
       },
       "top_companies": [
         {
           "company": "SpaceX",
-          "jobs": 386
+          "jobs": 384
         },
         {
           "company": "Anduril Industries",
@@ -5797,16 +5797,12 @@
           "jobs": 41
         },
         {
-          "company": "Anthropic",
-          "jobs": 29
-        },
-        {
           "company": "Stripe",
           "jobs": 29
         },
         {
-          "company": "Northrop Grumman",
-          "jobs": 25
+          "company": "Anthropic",
+          "jobs": 28
         },
         {
           "company": "Glean",
@@ -5817,13 +5813,17 @@
           "jobs": 20
         },
         {
-          "company": "Boeing",
-          "jobs": 18
+          "company": "Roblox",
+          "jobs": 15
+        },
+        {
+          "company": "Verkada",
+          "jobs": 14
         }
       ],
-      "unique_companies": 287,
-      "avg_jobs_per_company": 5.2,
-      "timestamp": "2026-12-08T00:51:50.873858+00:00"
+      "unique_companies": 279,
+      "avg_jobs_per_company": 5.14,
+      "timestamp": "2026-12-08T11:27:41.202164+00:00"
     }
   ]
 }
