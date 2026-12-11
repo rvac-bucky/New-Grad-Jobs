@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-11T03:54:36.544509+00:00",
+    "last_updated": "2026-12-11T20:19:10.347382+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-12",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-11",
-      "total_jobs": 1477,
+      "total_jobs": 1526,
       "categories": {
-        "data_ml": 156,
-        "software_engineering": 926,
+        "software_engineering": 957,
+        "infrastructure_sre": 247,
+        "data_ml": 159,
         "data_engineering": 40,
-        "other": 83,
-        "infrastructure_sre": 245,
         "quant_finance": 3,
-        "product_management": 3,
-        "hardware": 21
+        "other": 99,
+        "hardware": 18,
+        "product_management": 3
       },
       "tiers": {
-        "other": 573,
-        "unicorn": 844,
-        "faang_plus": 60
+        "unicorn": 840,
+        "other": 589,
+        "faang_plus": 97
       },
       "top_companies": [
         {
@@ -5786,19 +5786,23 @@
         },
         {
           "company": "Anduril Industries",
-          "jobs": 218
+          "jobs": 219
         },
         {
           "company": "OpenAI",
-          "jobs": 48
+          "jobs": 49
         },
         {
           "company": "Affirm",
           "jobs": 35
         },
         {
+          "company": "Boeing",
+          "jobs": 32
+        },
+        {
           "company": "Anthropic",
-          "jobs": 30
+          "jobs": 29
         },
         {
           "company": "Stripe",
@@ -5813,17 +5817,13 @@
           "jobs": 19
         },
         {
-          "company": "Verkada",
-          "jobs": 17
-        },
-        {
           "company": "Roblox",
-          "jobs": 16
+          "jobs": 17
         }
       ],
-      "unique_companies": 288,
-      "avg_jobs_per_company": 5.13,
-      "timestamp": "2026-12-11T03:54:36.542375+00:00"
+      "unique_companies": 298,
+      "avg_jobs_per_company": 5.12,
+      "timestamp": "2026-12-11T20:19:10.346418+00:00"
     }
   ]
 }
