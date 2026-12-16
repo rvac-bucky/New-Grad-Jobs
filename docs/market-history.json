@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-16T09:55:54.374256+00:00",
+    "last_updated": "2026-12-16T19:48:37.883438+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-17",
@@ -5763,30 +5763,30 @@
     },
     {
       "date": "2026-12-16",
-      "total_jobs": 1449,
+      "total_jobs": 1447,
       "categories": {
         "infrastructure_sre": 230,
-        "software_engineering": 926,
-        "other": 83,
-        "data_ml": 155,
-        "data_engineering": 35,
-        "quant_finance": 4,
-        "product_management": 4,
-        "hardware": 12
+        "software_engineering": 919,
+        "data_ml": 159,
+        "other": 82,
+        "data_engineering": 37,
+        "hardware": 11,
+        "quant_finance": 5,
+        "product_management": 4
       },
       "tiers": {
-        "unicorn": 832,
-        "other": 561,
+        "other": 558,
+        "unicorn": 833,
         "faang_plus": 56
       },
       "top_companies": [
         {
           "company": "SpaceX",
-          "jobs": 390
+          "jobs": 396
         },
         {
           "company": "Anduril Industries",
-          "jobs": 214
+          "jobs": 208
         },
         {
           "company": "OpenAI",
@@ -5802,7 +5802,11 @@
         },
         {
           "company": "Roblox",
-          "jobs": 22
+          "jobs": 21
+        },
+        {
+          "company": "Vercel",
+          "jobs": 20
         },
         {
           "company": "Glean",
@@ -5810,11 +5814,7 @@
         },
         {
           "company": "Stripe",
-          "jobs": 20
-        },
-        {
-          "company": "Vercel",
-          "jobs": 19
+          "jobs": 18
         },
         {
           "company": "Verkada",
@@ -5822,8 +5822,8 @@
         }
       ],
       "unique_companies": 283,
-      "avg_jobs_per_company": 5.12,
-      "timestamp": "2026-12-16T09:55:54.373229+00:00"
+      "avg_jobs_per_company": 5.11,
+      "timestamp": "2026-12-16T19:48:37.882511+00:00"
     }
   ]
 }
