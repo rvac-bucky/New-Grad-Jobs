@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17T14:35:04.571389+00:00",
+    "last_updated": "2026-12-17T19:21:21.794063+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-18",
@@ -5763,30 +5763,30 @@
     },
     {
       "date": "2026-12-17",
-      "total_jobs": 1467,
+      "total_jobs": 1420,
       "categories": {
-        "infrastructure_sre": 224,
-        "software_engineering": 940,
-        "data_engineering": 32,
-        "other": 97,
-        "hardware": 13,
-        "data_ml": 152,
-        "quant_finance": 5,
+        "software_engineering": 918,
+        "infrastructure_sre": 220,
+        "data_ml": 146,
+        "other": 83,
+        "data_engineering": 34,
+        "hardware": 11,
+        "quant_finance": 4,
         "product_management": 4
       },
       "tiers": {
-        "other": 531,
-        "unicorn": 833,
-        "faang_plus": 103
+        "other": 530,
+        "unicorn": 836,
+        "faang_plus": 54
       },
       "top_companies": [
         {
           "company": "SpaceX",
-          "jobs": 394
+          "jobs": 395
         },
         {
           "company": "Anduril Industries",
-          "jobs": 208
+          "jobs": 211
         },
         {
           "company": "OpenAI",
@@ -5798,19 +5798,11 @@
         },
         {
           "company": "Anthropic",
-          "jobs": 29
+          "jobs": 30
         },
         {
           "company": "Robinhood",
           "jobs": 28
-        },
-        {
-          "company": "Boeing",
-          "jobs": 24
-        },
-        {
-          "company": "Northrop Grumman",
-          "jobs": 23
         },
         {
           "company": "Roblox",
@@ -5819,11 +5811,19 @@
         {
           "company": "Vercel",
           "jobs": 20
+        },
+        {
+          "company": "Glean",
+          "jobs": 20
+        },
+        {
+          "company": "Stripe",
+          "jobs": 18
         }
       ],
       "unique_companies": 269,
-      "avg_jobs_per_company": 5.45,
-      "timestamp": "2026-12-17T14:35:04.570585+00:00"
+      "avg_jobs_per_company": 5.28,
+      "timestamp": "2026-12-17T19:21:21.793237+00:00"
     }
   ]
 }
