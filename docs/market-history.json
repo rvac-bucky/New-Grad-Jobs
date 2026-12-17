@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17T07:21:28.054922+00:00",
+    "last_updated": "2026-12-17T14:35:04.571389+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-18",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-17",
-      "total_jobs": 1400,
+      "total_jobs": 1467,
       "categories": {
-        "software_engineering": 903,
-        "infrastructure_sre": 225,
-        "data_engineering": 33,
-        "data_ml": 146,
-        "other": 73,
-        "hardware": 11,
+        "infrastructure_sre": 224,
+        "software_engineering": 940,
+        "data_engineering": 32,
+        "other": 97,
+        "hardware": 13,
+        "data_ml": 152,
         "quant_finance": 5,
         "product_management": 4
       },
       "tiers": {
-        "unicorn": 834,
-        "other": 518,
-        "faang_plus": 48
+        "other": 531,
+        "unicorn": 833,
+        "faang_plus": 103
       },
       "top_companies": [
         {
@@ -5805,25 +5805,25 @@
           "jobs": 28
         },
         {
+          "company": "Boeing",
+          "jobs": 24
+        },
+        {
+          "company": "Northrop Grumman",
+          "jobs": 23
+        },
+        {
           "company": "Roblox",
           "jobs": 22
         },
         {
           "company": "Vercel",
           "jobs": 20
-        },
-        {
-          "company": "Glean",
-          "jobs": 20
-        },
-        {
-          "company": "Stripe",
-          "jobs": 18
         }
       ],
-      "unique_companies": 258,
-      "avg_jobs_per_company": 5.43,
-      "timestamp": "2026-12-17T07:21:28.053811+00:00"
+      "unique_companies": 269,
+      "avg_jobs_per_company": 5.45,
+      "timestamp": "2026-12-17T14:35:04.570585+00:00"
     }
   ]
 }
