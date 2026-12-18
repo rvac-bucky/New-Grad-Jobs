@@ -1,20 +1,18 @@
 {
-  "status": "degraded",
-  "last_run": "2026-12-18T02:02:44.537752Z",
-  "total_jobs": 1430,
+  "status": "ok",
+  "last_run": "2026-12-18T08:01:06.801058Z",
+  "total_jobs": 1433,
   "source_counts": {
-    "greenhouse": 18082,
+    "greenhouse": 18084,
     "lever": 314,
-    "ashby": 3519,
-    "jobspy": 1698,
-    "workday": 0
+    "ashby": 3513,
+    "jobspy": 1697,
+    "workday": 200
   },
-  "zero_sources": [
-    "workday"
-  ],
-  "run_duration_seconds": 333.6,
+  "zero_sources": [],
+  "run_duration_seconds": 318.7,
   "configured_company_apis": 213,
   "enabled_sources": 4,
-  "active_hiring_companies": 261,
-  "active_sources": 4
+  "active_hiring_companies": 271,
+  "active_sources": 5
 }
