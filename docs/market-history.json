@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-21T01:29:37.221534+00:00",
+    "last_updated": "2026-12-21T07:41:26.328657+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-22",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-21",
-      "total_jobs": 1371,
+      "total_jobs": 1392,
       "categories": {
-        "software_engineering": 883,
-        "hardware": 10,
-        "data_ml": 145,
-        "infrastructure_sre": 225,
-        "data_engineering": 29,
-        "other": 73,
+        "software_engineering": 892,
+        "infrastructure_sre": 220,
+        "data_ml": 156,
+        "other": 77,
+        "hardware": 11,
+        "data_engineering": 30,
         "quant_finance": 3,
         "product_management": 3
       },
       "tiers": {
-        "unicorn": 819,
-        "other": 507,
-        "faang_plus": 45
+        "other": 515,
+        "unicorn": 829,
+        "faang_plus": 48
       },
       "top_companies": [
         {
@@ -5802,11 +5802,15 @@
         },
         {
           "company": "Robinhood",
-          "jobs": 30
+          "jobs": 31
         },
         {
           "company": "Roblox",
           "jobs": 25
+        },
+        {
+          "company": "Glean",
+          "jobs": 21
         },
         {
           "company": "Vercel",
@@ -5814,16 +5818,12 @@
         },
         {
           "company": "Stripe",
-          "jobs": 17
-        },
-        {
-          "company": "Twitch",
-          "jobs": 14
+          "jobs": 16
         }
       ],
-      "unique_companies": 256,
-      "avg_jobs_per_company": 5.36,
-      "timestamp": "2026-12-21T01:29:37.220438+00:00"
+      "unique_companies": 262,
+      "avg_jobs_per_company": 5.31,
+      "timestamp": "2026-12-21T07:41:26.326336+00:00"
     }
   ]
 }
