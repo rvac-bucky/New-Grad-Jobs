@@ -1,77 +1,13 @@
 {
   "meta": {
-    "last_updated": "2026-12-21T23:44:16.797200+00:00",
+    "last_updated": "2026-12-22T04:19:10.004422+00:00",
     "total_snapshots": 91,
     "date_range": {
-      "start": "2026-09-22",
-      "end": "2026-12-21"
+      "start": "2026-09-23",
+      "end": "2026-12-22"
     }
   },
   "snapshots": [
-    {
-      "date": "2026-09-22",
-      "total_jobs": 1503,
-      "categories": {
-        "software_engineering": 963,
-        "data_ml": 150,
-        "infrastructure_sre": 208,
-        "other": 132,
-        "data_engineering": 26,
-        "hardware": 12,
-        "quant_finance": 9,
-        "product_management": 3
-      },
-      "tiers": {
-        "other": 634,
-        "unicorn": 724,
-        "faang_plus": 145
-      },
-      "top_companies": [
-        {
-          "company": "SpaceX",
-          "jobs": 275
-        },
-        {
-          "company": "Anduril Industries",
-          "jobs": 212
-        },
-        {
-          "company": "OpenAI",
-          "jobs": 58
-        },
-        {
-          "company": "xAI",
-          "jobs": 38
-        },
-        {
-          "company": "Anthropic",
-          "jobs": 33
-        },
-        {
-          "company": "Stripe",
-          "jobs": 28
-        },
-        {
-          "company": "Leidos",
-          "jobs": 27
-        },
-        {
-          "company": "Lyft",
-          "jobs": 26
-        },
-        {
-          "company": "Boeing",
-          "jobs": 24
-        },
-        {
-          "company": "Affirm",
-          "jobs": 22
-        }
-      ],
-      "unique_companies": 235,
-      "avg_jobs_per_company": 6.4,
-      "timestamp": "2026-09-22T22:15:41.722701+00:00"
-    },
     {
       "date": "2026-09-23",
       "total_jobs": 1564,
@@ -5824,6 +5760,70 @@
       "unique_companies": 260,
       "avg_jobs_per_company": 5.36,
       "timestamp": "2026-12-21T23:44:16.796215+00:00"
+    },
+    {
+      "date": "2026-12-22",
+      "total_jobs": 1385,
+      "categories": {
+        "other": 69,
+        "software_engineering": 895,
+        "data_ml": 147,
+        "data_engineering": 33,
+        "infrastructure_sre": 226,
+        "hardware": 11,
+        "product_management": 3,
+        "quant_finance": 1
+      },
+      "tiers": {
+        "other": 506,
+        "faang_plus": 51,
+        "unicorn": 828
+      },
+      "top_companies": [
+        {
+          "company": "SpaceX",
+          "jobs": 397
+        },
+        {
+          "company": "Anduril Industries",
+          "jobs": 207
+        },
+        {
+          "company": "OpenAI",
+          "jobs": 44
+        },
+        {
+          "company": "Affirm",
+          "jobs": 32
+        },
+        {
+          "company": "Anthropic",
+          "jobs": 31
+        },
+        {
+          "company": "Robinhood",
+          "jobs": 29
+        },
+        {
+          "company": "Roblox",
+          "jobs": 25
+        },
+        {
+          "company": "Glean",
+          "jobs": 21
+        },
+        {
+          "company": "Vercel",
+          "jobs": 21
+        },
+        {
+          "company": "Stripe",
+          "jobs": 16
+        }
+      ],
+      "unique_companies": 256,
+      "avg_jobs_per_company": 5.41,
+      "timestamp": "2026-12-22T04:19:10.003559+00:00"
     }
   ]
 }
