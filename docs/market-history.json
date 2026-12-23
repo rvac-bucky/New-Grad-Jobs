@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23T10:52:35.353349+00:00",
+    "last_updated": "2026-12-23T17:44:50.541543+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-24",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-23",
-      "total_jobs": 1397,
+      "total_jobs": 1383,
       "categories": {
-        "data_engineering": 41,
-        "software_engineering": 887,
-        "data_ml": 154,
+        "software_engineering": 876,
+        "data_ml": 153,
         "infrastructure_sre": 228,
-        "other": 70,
+        "other": 74,
+        "data_engineering": 35,
         "hardware": 13,
         "product_management": 3,
         "quant_finance": 1
       },
       "tiers": {
-        "unicorn": 820,
-        "other": 522,
-        "faang_plus": 55
+        "unicorn": 819,
+        "faang_plus": 51,
+        "other": 513
       },
       "top_companies": [
         {
@@ -5790,19 +5790,19 @@
         },
         {
           "company": "OpenAI",
-          "jobs": 44
+          "jobs": 43
         },
         {
-          "company": "Affirm",
-          "jobs": 31
+          "company": "Robinhood",
+          "jobs": 30
         },
         {
           "company": "Anthropic",
           "jobs": 30
         },
         {
-          "company": "Robinhood",
-          "jobs": 28
+          "company": "Affirm",
+          "jobs": 29
         },
         {
           "company": "Roblox",
@@ -5817,13 +5817,13 @@
           "jobs": 21
         },
         {
-          "company": "Stripe",
-          "jobs": 16
+          "company": "MongoDB",
+          "jobs": 17
         }
       ],
-      "unique_companies": 269,
-      "avg_jobs_per_company": 5.19,
-      "timestamp": "2026-12-23T10:52:35.351265+00:00"
+      "unique_companies": 262,
+      "avg_jobs_per_company": 5.28,
+      "timestamp": "2026-12-23T17:44:50.540594+00:00"
     }
   ]
 }
