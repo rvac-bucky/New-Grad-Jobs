@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-24T02:50:25.017437+00:00",
+    "last_updated": "2026-12-24T09:36:43.528532+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-25",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-24",
-      "total_jobs": 1400,
+      "total_jobs": 1398,
       "categories": {
+        "infrastructure_sre": 226,
         "software_engineering": 890,
-        "infrastructure_sre": 230,
-        "hardware": 12,
-        "data_engineering": 39,
-        "other": 63,
-        "data_ml": 162,
-        "product_management": 3,
-        "quant_finance": 1
+        "hardware": 15,
+        "data_engineering": 37,
+        "other": 69,
+        "data_ml": 156,
+        "quant_finance": 2,
+        "product_management": 3
       },
       "tiers": {
         "unicorn": 818,
         "other": 526,
-        "faang_plus": 56
+        "faang_plus": 54
       },
       "top_companies": [
         {
@@ -5810,7 +5810,7 @@
         },
         {
           "company": "Glean",
-          "jobs": 21
+          "jobs": 22
         },
         {
           "company": "Vercel",
@@ -5821,9 +5821,9 @@
           "jobs": 18
         }
       ],
-      "unique_companies": 272,
-      "avg_jobs_per_company": 5.15,
-      "timestamp": "2026-12-24T02:50:24.983717+00:00"
+      "unique_companies": 265,
+      "avg_jobs_per_company": 5.28,
+      "timestamp": "2026-12-24T09:36:43.527329+00:00"
     }
   ]
 }
