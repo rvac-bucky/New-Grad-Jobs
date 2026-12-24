@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-24T09:36:43.528532+00:00",
+    "last_updated": "2026-12-24T16:55:37.087176+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-25",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-24",
-      "total_jobs": 1398,
+      "total_jobs": 1389,
       "categories": {
+        "data_ml": 155,
+        "software_engineering": 883,
         "infrastructure_sre": 226,
-        "software_engineering": 890,
-        "hardware": 15,
-        "data_engineering": 37,
+        "hardware": 14,
         "other": 69,
-        "data_ml": 156,
-        "quant_finance": 2,
-        "product_management": 3
+        "data_engineering": 38,
+        "product_management": 3,
+        "quant_finance": 1
       },
       "tiers": {
-        "unicorn": 818,
-        "other": 526,
-        "faang_plus": 54
+        "unicorn": 819,
+        "other": 517,
+        "faang_plus": 53
       },
       "top_companies": [
         {
@@ -5821,9 +5821,9 @@
           "jobs": 18
         }
       ],
-      "unique_companies": 265,
-      "avg_jobs_per_company": 5.28,
-      "timestamp": "2026-12-24T09:36:43.527329+00:00"
+      "unique_companies": 255,
+      "avg_jobs_per_company": 5.45,
+      "timestamp": "2026-12-24T16:55:37.086145+00:00"
     }
   ]
 }
