@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-26T01:27:55.875520+00:00",
+    "last_updated": "2026-12-26T07:35:46.227392+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-27",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-26",
-      "total_jobs": 1396,
+      "total_jobs": 1353,
       "categories": {
-        "software_engineering": 895,
-        "data_ml": 158,
-        "infrastructure_sre": 230,
-        "hardware": 13,
-        "other": 63,
-        "data_engineering": 33,
+        "software_engineering": 870,
+        "data_ml": 156,
+        "infrastructure_sre": 219,
+        "other": 59,
+        "hardware": 14,
+        "data_engineering": 31,
         "product_management": 3,
         "quant_finance": 1
       },
       "tiers": {
-        "unicorn": 817,
-        "other": 523,
-        "faang_plus": 56
+        "other": 483,
+        "unicorn": 816,
+        "faang_plus": 54
       },
       "top_companies": [
         {
@@ -5801,10 +5801,6 @@
           "jobs": 29
         },
         {
-          "company": "Leidos",
-          "jobs": 28
-        },
-        {
           "company": "Robinhood",
           "jobs": 27
         },
@@ -5819,11 +5815,15 @@
         {
           "company": "Vercel",
           "jobs": 21
+        },
+        {
+          "company": "MongoDB",
+          "jobs": 18
         }
       ],
-      "unique_companies": 239,
-      "avg_jobs_per_company": 5.84,
-      "timestamp": "2026-12-26T01:27:55.874485+00:00"
+      "unique_companies": 228,
+      "avg_jobs_per_company": 5.93,
+      "timestamp": "2026-12-26T07:35:46.225915+00:00"
     }
   ]
 }
