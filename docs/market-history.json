@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27T02:05:28.887192+00:00",
+    "last_updated": "2026-12-27T08:44:19.149631+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-28",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-27",
-      "total_jobs": 1342,
+      "total_jobs": 1363,
       "categories": {
-        "other": 59,
-        "software_engineering": 865,
-        "data_ml": 154,
-        "infrastructure_sre": 216,
+        "software_engineering": 875,
+        "data_engineering": 32,
+        "other": 65,
+        "data_ml": 156,
+        "infrastructure_sre": 218,
         "hardware": 13,
-        "data_engineering": 31,
         "product_management": 3,
         "quant_finance": 1
       },
       "tiers": {
-        "other": 483,
+        "other": 484,
         "unicorn": 808,
-        "faang_plus": 51
+        "faang_plus": 71
       },
       "top_companies": [
         {
@@ -5790,7 +5790,7 @@
         },
         {
           "company": "OpenAI",
-          "jobs": 41
+          "jobs": 42
         },
         {
           "company": "Anthropic",
@@ -5813,17 +5813,17 @@
           "jobs": 22
         },
         {
-          "company": "Vercel",
+          "company": "Boeing",
           "jobs": 21
         },
         {
-          "company": "MongoDB",
-          "jobs": 18
+          "company": "Vercel",
+          "jobs": 21
         }
       ],
-      "unique_companies": 231,
-      "avg_jobs_per_company": 5.81,
-      "timestamp": "2026-12-27T02:05:28.886148+00:00"
+      "unique_companies": 230,
+      "avg_jobs_per_company": 5.93,
+      "timestamp": "2026-12-27T08:44:19.148812+00:00"
     }
   ]
 }
