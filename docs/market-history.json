@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-29T13:04:37.887512+00:00",
+    "last_updated": "2026-12-29T20:49:52.255497+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-09-30",
@@ -5763,26 +5763,26 @@
     },
     {
       "date": "2026-12-29",
-      "total_jobs": 1315,
+      "total_jobs": 1295,
       "categories": {
-        "software_engineering": 850,
+        "software_engineering": 848,
+        "data_engineering": 31,
+        "data_ml": 149,
+        "infrastructure_sre": 212,
         "product_management": 3,
-        "data_engineering": 30,
-        "data_ml": 154,
-        "infrastructure_sre": 217,
-        "hardware": 12,
-        "other": 48,
+        "other": 43,
+        "hardware": 8,
         "quant_finance": 1
       },
       "tiers": {
-        "unicorn": 793,
-        "faang_plus": 45,
-        "other": 477
+        "other": 460,
+        "faang_plus": 43,
+        "unicorn": 792
       },
       "top_companies": [
         {
           "company": "SpaceX",
-          "jobs": 392
+          "jobs": 393
         },
         {
           "company": "Anduril Industries",
@@ -5821,9 +5821,9 @@
           "jobs": 19
         }
       ],
-      "unique_companies": 220,
-      "avg_jobs_per_company": 5.98,
-      "timestamp": "2026-12-29T13:04:37.885298+00:00"
+      "unique_companies": 210,
+      "avg_jobs_per_company": 6.17,
+      "timestamp": "2026-12-29T20:49:52.254326+00:00"
     }
   ]
 }
