@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-30T08:50:14.500865+00:00",
+    "last_updated": "2026-12-30T16:43:07.473212+00:00",
     "total_snapshots": 91,
     "date_range": {
       "start": "2026-10-01",
@@ -5763,21 +5763,21 @@
     },
     {
       "date": "2026-12-30",
-      "total_jobs": 1366,
+      "total_jobs": 1279,
       "categories": {
-        "other": 63,
-        "infrastructure_sre": 225,
-        "software_engineering": 890,
-        "data_ml": 149,
-        "data_engineering": 27,
+        "software_engineering": 839,
+        "data_ml": 148,
+        "other": 39,
+        "infrastructure_sre": 213,
+        "data_engineering": 28,
         "product_management": 3,
         "hardware": 8,
         "quant_finance": 1
       },
       "tiers": {
-        "other": 481,
-        "unicorn": 792,
-        "faang_plus": 93
+        "unicorn": 789,
+        "other": 443,
+        "faang_plus": 47
       },
       "top_companies": [
         {
@@ -5801,12 +5801,8 @@
           "jobs": 28
         },
         {
-          "company": "Leidos",
-          "jobs": 28
-        },
-        {
           "company": "Affirm",
-          "jobs": 25
+          "jobs": 23
         },
         {
           "company": "Roblox",
@@ -5819,11 +5815,15 @@
         {
           "company": "Vercel",
           "jobs": 21
+        },
+        {
+          "company": "Lyft",
+          "jobs": 19
         }
       ],
-      "unique_companies": 211,
-      "avg_jobs_per_company": 6.47,
-      "timestamp": "2026-12-30T08:50:14.499954+00:00"
+      "unique_companies": 201,
+      "avg_jobs_per_company": 6.36,
+      "timestamp": "2026-12-30T16:43:07.472126+00:00"
     }
   ]
 }
